@@ -2,7 +2,7 @@
 
 [![Validate](https://github.com/gsnhf/battery-level-card/actions/workflows/validate.yml/badge.svg)](https://github.com/gsnhf/battery-level-card/actions/workflows/validate.yml)
 
-A custom Lovelace card for Home Assistant that renders a device battery level as a visual battery indicator.
+A custom Lovelace dashboard card for Home Assistant that renders a device battery level as a visual battery indicator. This is a frontend plugin, not a Home Assistant integration; it does not add entities or require a `custom_components` directory.
 
 ![Battery Level Card Icon](docs/icon.svg)
 
@@ -14,17 +14,18 @@ A custom Lovelace card for Home Assistant that renders a device battery level as
 - Built-in Lovelace visual editor support
 - Horizontal or vertical battery layout
 - Optional title shown beside or above the battery
-- HACS compatible for simple installation
+- HACS Dashboard (Lovelace plugin) compatible
 
 ## Installation
 
 ### HACS (recommended)
 1. Open HACS in Home Assistant.
-2. Go to Frontend.
-3. Open the menu in the top right and choose Custom repositories.
-4. Add this repository with the category Lovelace.
-5. Search for Battery Level Card and install it.
-6. Restart Home Assistant.
+2. Open the menu and choose **Custom repositories**.
+3. Add `https://github.com/gsnhf/battery-level-card` and select **Dashboard** as the repository type. HACS calls Lovelace cards "Dashboard" plugins.
+4. Search for **Battery Level Card** and install it.
+5. Restart Home Assistant.
+
+Once this repository is available in the default HACS catalog, you can find and install it directly under **Dashboard** without adding it as a custom repository first.
 
 ### Manual
 1. Copy `battery-level-card.js` to `config/www/community/battery-level-card/`.

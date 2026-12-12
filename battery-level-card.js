@@ -358,7 +358,7 @@ if (!window.customCards.some((c) => c.type === "battery-level-card")) {
 }
 
 console.info(
-  "%c BATTERY-LEVEL-CARD %c v2026.03.10.1 ",
+  "%c BATTERY-LEVEL-CARD %c v2026.12.12 ",
   "color:white;background:#16a34a;font-weight:bold;padding:2px 6px;border-radius:4px 0 0 4px;",
   "color:#16a34a;background:#e5e7eb;font-weight:bold;padding:2px 6px;border-radius:0 4px 4px 0;"
 );
